@@ -120,7 +120,7 @@
     <button id="noBtn">No 😢</button>
   </div>
 
-  <div id="message">YAY!!! I love you 💕</div>
+  <div id="message"> I love you 💕</div>
 
   <!-- Background Music -->
   <audio id="bgMusic" loop>
