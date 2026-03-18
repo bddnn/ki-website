@@ -142,11 +142,7 @@
       yesBtn.style.display = "none";
       noBtn.style.display = "none";
 
-      fetch("https://example.com/yes", {
-        method: "POST",
-        body: JSON.stringify({ answer: "yes", name: "Ki" }),
-        headers: { "Content-Type": "application/json" }
-      }).catch(() => {});
+      
     });
 
     noBtn.addEventListener("mouseover", () => {
